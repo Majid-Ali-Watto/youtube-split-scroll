@@ -49,6 +49,8 @@ Click the toolbar icon to:
 - Show or hide the **Comments / Back to video** button.
 - Put the **suggestions on the left** (video and comments on the right).
 - **Hide Shorts** in the suggestions.
+- **Hide homepage filters**: remove the category/filter chips from YouTube's homepage.
+- **Hide homepage ads**: remove sponsored and promoted items from YouTube's homepage.
 - Use **split scrolling in theater mode**: the page scrolls the wide player
   away, then each column scrolls on its own.
 - Reset the suggestions column width.

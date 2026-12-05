@@ -16,6 +16,8 @@ const YSS_DEFAULTS = Object.freeze({
     hideShorts: false,     // hide Shorts in the suggestions
     theaterSplit: false,   // independent column scrolling below the player in theater mode
     sidebarWidth: 0,       // suggestions column width in px; 0 = YouTube's default
+    hideFilters: false,    // hide the category/filter chips on the YouTube homepage
+    hideHomepageAds: false, // hide sponsored/promoted items on the YouTube homepage
 });
 
 const YSS_LIMITS = Object.freeze({

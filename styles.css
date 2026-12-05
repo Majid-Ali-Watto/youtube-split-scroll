@@ -126,11 +126,15 @@ html.ycl-resizing * {
 }
 
 /* Hide Shorts in the suggestions (and anywhere else on the watch page). */
-html.ycl-hide-shorts ytd-watch-flexy :is(
+html.ycl-hide-shorts :is(
     ytd-reel-shelf-renderer,
+    ytd-rich-shelf-renderer:has(a[href^="/shorts/"]),
+    ytd-reel-video-renderer,
     ytm-shorts-lockup-view-model,
     ytm-shorts-lockup-view-model-v2,
     grid-shelf-view-model:has(ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2, a[href^="/shorts/"]),
+    ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+    ytd-grid-video-renderer:has(a[href^="/shorts/"]),
     ytd-compact-video-renderer:has(a[href^="/shorts/"]),
     ytd-video-renderer:has(a[href^="/shorts/"]),
     yt-lockup-view-model:has(a[href^="/shorts/"])
@@ -362,4 +366,77 @@ html.ycl-docked:not(.ycl-player-only) ytd-watch-flexy #primary ytd-watch-metadat
     align-self: center !important;
     margin-top: 0 !important;
     margin-bottom: 0 !important;
+}
+
+/* Hide the category/filter chips shown across the YouTube homepage. */
+html.ycl-homepage.ycl-hide-filters .page-header-portal,
+html.ycl-homepage.ycl-hide-filters [id^="page-header-portal"],
+html.ycl-homepage.ycl-hide-filters [id*="filter-chip"],
+html.ycl-homepage.ycl-hide-filters ytd-feed-filter-chip-bar-renderer,
+html.ycl-homepage.ycl-hide-filters yt-chip-bar-renderer,
+html.ycl-homepage.ycl-hide-filters #frosted-glass,
+html.ycl-homepage.ycl-hide-filters #header.ytd-rich-grid-renderer,
+html.ycl-homepage.ycl-hide-filters ytd-rich-grid-renderer > #header {
+    display: none !important;
+    position: static !important;
+    width: 0 !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+}
+
+html.ycl-homepage.ycl-hide-filters ytd-browse[page-subtype="home"] {
+    position: relative !important;
+    top: 0 !important;
+}
+
+html.ycl-homepage.ycl-hide-filters ytd-browse[page-subtype="home"] ytd-two-column-browse-results-renderer,
+html.ycl-homepage.ycl-hide-filters ytd-browse[page-subtype="home"] ytd-rich-grid-renderer,
+html.ycl-homepage.ycl-hide-filters ytd-rich-grid-renderer #contents {
+    position: relative !important;
+    top: 0 !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Hide sponsored and promoted items on the YouTube homepage. */
+html.ycl-homepage.ycl-hide-homepage-ads :is(
+    ytd-ad-slot-renderer,
+    ytd-display-ad-renderer,
+    ytd-in-feed-ad-layout-renderer,
+    ytd-promoted-sparkles-text-search-renderer,
+    ytd-promoted-sparkles-web-renderer,
+    ytd-promoted-video-renderer,
+    ytd-compact-promoted-video-renderer,
+    ytd-rich-item-renderer:has(ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-promoted-sparkles-text-search-renderer, ytd-promoted-sparkles-web-renderer, ytd-promoted-video-renderer),
+    ytd-rich-section-renderer:has(ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-promoted-sparkles-text-search-renderer, ytd-promoted-sparkles-web-renderer)
+) {
+    display: none !important;
+}
+
+html.ycl-homepage.ycl-hide-homepage-ads ytd-rich-grid-renderer #contents:empty {
+    display: none !important;
+}
+
+html.ycl-homepage.ycl-hide-homepage-ads ytd-rich-grid-renderer ytd-rich-item-renderer:empty,
+html.ycl-homepage.ycl-hide-homepage-ads ytd-rich-grid-renderer ytd-rich-section-renderer:empty,
+html.ycl-homepage.ycl-hide-homepage-ads ytd-rich-grid-renderer ytd-rich-item-renderer[is-promoted],
+html.ycl-homepage.ycl-hide-homepage-ads ytd-rich-grid-renderer ytd-rich-section-renderer[is-promoted] {
+    display: none !important;
+}
+
+/* Keep the masthead opaque and above scrolling homepage content when filters are hidden. */
+html.ycl-homepage.ycl-hide-filters #masthead-container,
+html.ycl-homepage.ycl-hide-filters #masthead,
+html.ycl-homepage.ycl-hide-filters ytd-masthead {
+    background: var(--yt-spec-base-background, #0f0f0f) !important;
+    z-index: 2200 !important;
+}
+
+html.ycl-homepage.ycl-hide-filters #masthead-container {
+    box-shadow: 0 1px 0 var(--yt-spec-10-percent-layer, rgba(255,255,255,0.10)) !important;
+    margin-bottom: 8px !important;
 }

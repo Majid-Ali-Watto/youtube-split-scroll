@@ -404,10 +404,11 @@ function applyLayout() {
     root.classList.toggle('ycl-split', mode === 'split');
     root.classList.toggle('ycl-theater-split', mode === 'theater');
     root.classList.toggle('ycl-swap', watching && settings.swapSides);
-    root.classList.toggle('ycl-hide-shorts', watching && settings.hideShorts);
+    root.classList.toggle('ycl-hide-shorts', settings.enabled && settings.hideShorts);
     root.classList.toggle('ycl-player-only', settings.dockParts === 'player');
-    setTheaterWheel(mode === 'theater');
-    applySidebarWidth();
+    root.classList.toggle('ycl-homepage', location.pathname === '/');
+    root.classList.toggle('ycl-hide-filters', settings.enabled && settings.hideFilters);
+    root.classList.toggle('ycl-hide-homepage-ads', settings.enabled && settings.hideHomepageAds);
 
     if (watching) {
         moveCommentsToLeft();
@@ -456,7 +457,9 @@ let observedTarget = null;
 
 const observer = new MutationObserver((records) => {
     if (observedTarget === document.body && getFlexy()) connectObserver();
-    if (!isWatchPage()) return;
+    if (!isWatchPage()) {
+        return;
+    }
     if (records.some((r) => r.type === 'attributes' && r.target === getFlexy())) {
         applyLayout();
         return;
@@ -516,5 +519,8 @@ chrome.storage.onChanged.addListener((changes, area) => {
             changed = true;
         }
     }
-    if (changed) applySettings();
+    if (changed) {
+        applySettings();
+        applySidebarWidth();
+    }
 });

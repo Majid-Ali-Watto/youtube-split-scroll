@@ -83,6 +83,12 @@
   "settingHideShorts": {
     "message": "Hide Shorts"
   },
+  "settingHideFilters": {
+    "message": "Hide homepage filters"
+  },
+  "settingHideHomepageAds": {
+    "message": "Hide homepage ads"
+  },
   "settingTheater": {
     "message": "Theater mode split"
   },
@@ -149,5 +155,11 @@
   },
   "settingHideShortsDesc": {
     "message": "Remove Shorts from suggestions"
+  },
+  "settingHideFiltersDesc": {
+    "message": "Remove category chips from the YouTube homepage"
+  },
+  "settingHideHomepageAdsDesc": {
+    "message": "Remove sponsored and promoted items from the homepage"
   }
 }

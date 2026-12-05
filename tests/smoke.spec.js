@@ -81,8 +81,28 @@ test('popup shows the version and saves settings', async ({ page, extensionId, w
     await page.getByLabel(/Hide Shorts/).check();
     expect(await worker.evaluate(() => chrome.storage.local.get('hideShorts'))).toEqual({ hideShorts: true });
 
+    await page.getByLabel(/Hide homepage filters/).check();
+    expect(await worker.evaluate(() => chrome.storage.local.get('hideFilters'))).toEqual({ hideFilters: true });
+
+    await page.getByLabel(/Hide homepage ads/).check();
+    expect(await worker.evaluate(() => chrome.storage.local.get('hideHomepageAds'))).toEqual({ hideHomepageAds: true });
+
     await page.locator('#enabled').uncheck();
     await expect(page.locator('#settings')).toHaveAttribute('disabled', '');
+});
+
+test('homepage filters, Shorts, and ads can be changed live', async ({ page, setSettings }) => {
+    await page.goto('https://www.youtube.com/', { waitUntil: 'domcontentloaded' });
+    await setSettings({ hideFilters: true, hideShorts: true, hideHomepageAds: true, enabled: true });
+    await expect(page.locator('html')).toHaveClass(/ycl-homepage/, { timeout: 10_000 });
+    await expect(page.locator('html')).toHaveClass(/ycl-hide-filters/);
+    await expect(page.locator('html')).toHaveClass(/ycl-hide-shorts/);
+    await expect(page.locator('html')).toHaveClass(/ycl-hide-homepage-ads/);
+
+    await setSettings({ hideFilters: false, hideShorts: false, hideHomepageAds: false });
+    await expect(page.locator('html')).not.toHaveClass(/ycl-hide-filters/);
+    await expect(page.locator('html')).not.toHaveClass(/ycl-hide-shorts/);
+    await expect(page.locator('html')).not.toHaveClass(/ycl-hide-homepage-ads/);
 });
 
 test('popup does not flag an up-to-date YouTube tab as stale', async ({ page, context, extensionId }) => {
