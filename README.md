@@ -67,7 +67,7 @@ browsers) or in Firefox's add-on settings → *Manage Extension Shortcuts*.
 
 - Chromium-based desktop browsers: Google Chrome, Microsoft Edge, Brave,
   Opera, Vivaldi (any version with Manifest V3 support, Chrome 88+).
-- Firefox 121+ (Manifest V3); loaded as a temporary add-on, see below, or
+- Firefox 142+ (Manifest V3); loaded as a temporary add-on, see below, or
   permanently once signed on addons.mozilla.org.
 - Not supported as-is: Safari (needs conversion with Xcode's Safari Web
   Extension tools) and mobile browsers.

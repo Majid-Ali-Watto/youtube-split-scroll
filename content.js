@@ -414,7 +414,7 @@ function applyLayout() {
         observeDockParts();
         ensureDivider();
         ensureJumpButton();
-    } else if (!settings.enabled) {
+    } else {
         restoreComments();
         removeDivider();
         removeJumpButton();
