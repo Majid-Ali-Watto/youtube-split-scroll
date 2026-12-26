@@ -1,4 +1,4 @@
-// YouTube Split Scroll
+// Split Scroll for YouTube
 // Author: Majid Ali (https://majidev.netlify.app)
 // License: MIT
 
@@ -19,7 +19,7 @@ function showState(enabled) {
     chrome.action.setBadgeBackgroundColor({ color: '#c0392b' });
     chrome.action.setBadgeTextColor?.({ color: '#ffffff' });
     chrome.action.setTitle({
-        title: `${msg('extName', 'YouTube Split Scroll')}: ${enabled ? msg('stateOn', 'On') : msg('stateOff', 'Off')}`,
+        title: `${msg('extName', 'Split Scroll for YouTube')}: ${enabled ? msg('stateOn', 'On') : msg('stateOff', 'Off')}`,
     });
 }
 

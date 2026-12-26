@@ -1,6 +1,6 @@
 # Terms of Use
 
-**YouTube Split Scroll: Comments Left & Docked Player**
+**Split Scroll for YouTube: Comments Left**
 Last updated: 16 November 2026
 
 By installing or using this extension you agree to these terms.

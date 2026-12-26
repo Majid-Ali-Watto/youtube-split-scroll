@@ -1,10 +1,10 @@
 {
   "extFullName": {
-    "message": "YouTube Split Scroll: Comments Left & Docked Player",
+    "message": "Split Scroll for YouTube: Comments Left",
     "description": "Full extension name shown in the browser's extension list and the stores."
   },
   "extName": {
-    "message": "YouTube Split Scroll",
+    "message": "Split Scroll for YouTube",
     "description": "Short extension name (toolbar tooltip, popup heading)."
   },
   "extDescription": {
@@ -12,7 +12,7 @@
     "description": "Extension description, max 132 characters."
   },
   "commandToggle": {
-    "message": "Turn YouTube Split Scroll on or off",
+    "message": "Turn Split Scroll for YouTube on or off",
     "description": "Keyboard shortcut description."
   },
   "badgeOff": {
@@ -45,7 +45,7 @@
     "message": "Comments left, independent scrolling, docked player."
   },
   "stateGroupLabel": {
-    "message": "Turn YouTube Split Scroll on or off"
+    "message": "Turn Split Scroll for YouTube on or off"
   },
   "statusOn": {
     "message": "Active · changes apply instantly"

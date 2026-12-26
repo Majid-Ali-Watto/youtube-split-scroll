@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-YouTube Split Scroll: a Manifest V3 browser extension that moves YouTube comments into a left column with independent scrolling and a docked player.
+Split Scroll for YouTube: a Manifest V3 browser extension that moves YouTube comments into a left column with independent scrolling and a docked player.
 
 Store listing and privacy: `store/listing.md`, `PRIVACY.md`. Changes: `CHANGELOG.md`.
 

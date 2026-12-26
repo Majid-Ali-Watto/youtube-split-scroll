@@ -57,7 +57,7 @@ const PROMO = `<!doctype html>
 </style></head><body>
   <div class="row">
     <img src="${dataUri(large)}" alt="">
-    <div><h1>YouTube<br>Split Scroll</h1><p>Read comments without losing the video.</p></div>
+    <div><h1>Split Scroll<br>for YouTube</h1><p>Read comments without losing the video.</p></div>
   </div>
   <ul><li>Comments left</li><li>Independent scroll</li><li>Docked player</li></ul>
 </body></html>`;

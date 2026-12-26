@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**YouTube Split Scroll: Comments Left & Docked Player**
+**Split Scroll for YouTube: Comments Left**
 Last updated: 21 November 2026
 
 ## Summary

@@ -3,6 +3,7 @@
   "name": "__MSG_extFullName__",
   "short_name": "__MSG_extName__",
   "version": "1.2.0",
+  "minimum_chrome_version": "121",
   "description": "__MSG_extDescription__",
   "default_locale": "en",
   "homepage_url": "https://majidev.netlify.app",

@@ -1,12 +1,12 @@
 # Store listing
 
 Copy for the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons
-(AMO). Upload `dist/youtube-split-scroll-<version>.zip` (from `npm run build`
-or the GitHub release); the same ZIP works in all three stores.
+(AMO); Opera Add-ons can use it too. Upload `dist/youtube-split-scroll-<version>.zip` (from `npm run build`
+or the GitHub release); the same ZIP works in all of them.
 
 ## Name
 
-YouTube Split Scroll: Comments Left & Docked Player
+Split Scroll for YouTube: Comments Left
 
 ## Summary (max 132 characters)
 
@@ -24,7 +24,7 @@ Read YouTube comments without losing the video.
 
 YouTube puts the comments far down the page and scrolls everything together,
 so reading comments pushes the player, title and Like/Subscribe buttons out of
-sight. YouTube Split Scroll fixes the watch page layout:
+sight. Split Scroll for YouTube fixes the watch page layout:
 
 • Comments sit in the left column, under the video.
 • The left column (video and comments) and the right column (suggestions)
@@ -37,7 +37,9 @@ Make it yours (toolbar popup):
 • Drag the line between the columns to resize them.
 • Put the suggestions on the left instead.
 • Choose when the player docks, or dock only the player.
-• Hide Shorts from the suggestions.
+• Hide Shorts.
+• Optionally hide the filter chips and sponsored items on the YouTube homepage
+  (both off by default).
 • Optional split scrolling in theater mode.
 • Alt+Shift+Y turns it on or off; an "OFF" badge shows when it's disabled.
 
@@ -46,18 +48,22 @@ only permission is storage, to remember your settings on your device.
 
 Open source (MIT): https://github.com/Majid-Ali-Watto/youtube-split-scroll
 
+Not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of
+Google LLC.
+
 ## Single purpose (Chrome Web Store)
 
-Rearranges the YouTube watch page so comments appear beside the video with
-independent scrolling and a docked player.
+Customizes YouTube's page layout: comments beside the video with independent
+scrolling and a docked player, and optional hiding of page sections the user
+doesn't want (Shorts, homepage filter chips, homepage sponsored items).
 
 ## Permission justification
 
 - `storage`: remembers the on/off switch and layout settings (column width,
-  docking options, swap sides, hide Shorts, theater split) on the user's
-  device.
+  docking options, swap sides, hide Shorts, homepage filters and sponsored
+  items, theater split) on the user's device.
 - Host access (`www.youtube.com`, `host_permissions` and the content script):
-  injects the stylesheet and script that rearrange the YouTube watch page, and
+  injects the stylesheet and script that rearrange YouTube's pages, and
   lets the popup tell whether the open YouTube tab is still running an older
   version of the script after an update (it then offers to reload the tab).
   No data is read or sent anywhere.
@@ -89,8 +95,14 @@ independent scrolling and a docked player.
 
 ## Screenshots
 
-`docs/screenshots/top.png` and `docs/screenshots/docked.png` (1280×800 or
-640×400 for the Chrome Web Store; crop or rescale as needed).
+Upload in order (1280×800, accepted by all stores):
+
+1. `store/screenshots/1-video.png`
+2. `store/screenshots/2-docked.png`
+3. `store/screenshots/3-settings.png`
+
+Commenter names are replaced and suggested videos blurred. The video shown is
+Big Buck Bunny (© Blender Foundation, CC BY).
 
 ## Translations
 

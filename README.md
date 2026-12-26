@@ -1,6 +1,6 @@
-<p align="center"><img src="icons/icon128.png" width="96" height="96" alt="YouTube Split Scroll logo"></p>
+<p align="center"><img src="icons/icon128.png" width="96" height="96" alt="Split Scroll for YouTube logo"></p>
 
-# YouTube Split Scroll: Comments Left & Docked Player
+# Split Scroll for YouTube: Comments Left
 
 ## The problem it solves
 
@@ -68,7 +68,7 @@ browsers) or in Firefox's add-on settings → *Manage Extension Shortcuts*.
 ## Supported browsers
 
 - Chromium-based desktop browsers: Google Chrome, Microsoft Edge, Brave,
-  Opera, Vivaldi (any version with Manifest V3 support, Chrome 88+).
+  Opera, Vivaldi (Chrome 121+).
 - Firefox 142+ (Manifest V3); loaded as a temporary add-on, see below, or
   permanently once signed on addons.mozilla.org.
 - Not supported as-is: Safari (needs conversion with Xcode's Safari Web

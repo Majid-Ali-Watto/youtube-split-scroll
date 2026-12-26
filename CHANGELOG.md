@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to YouTube Split Scroll. Versions follow
+All notable changes to Split Scroll for YouTube. Versions follow
 [Semantic Versioning](https://semver.org/).
 
 ## 1.2.0 — 2026-11-21
@@ -14,7 +14,8 @@ All notable changes to YouTube Split Scroll. Versions follow
   is remembered.
 - **Swap sides**: suggestions on the left, video and comments on the right.
 - **"Comments" / "Back to video" button** at the bottom of the left column.
-- **Hide Shorts** in the suggestions (optional).
+- **Hide Shorts** in the suggestions and on the homepage (optional).
+- **Hide homepage filters** and **Hide homepage ads** (optional, off by default).
 - **Split scrolling in theater mode** (optional): the page scrolls the wide
   player away, then each column scrolls on its own.
 - **New logo and icons**: comments, a resizable divider and a docked player on
@@ -43,6 +44,9 @@ All notable changes to YouTube Split Scroll. Versions follow
   column jump back to the top.
 
 ### Changed
+- Renamed from "YouTube Split Scroll" to **Split Scroll for YouTube**.
+- Requires Chrome 121 or later (older versions reject the shared
+  Chrome/Firefox manifest).
 - The page observer is disconnected while the extension is off, and watches
   only the video page once it exists.
 
